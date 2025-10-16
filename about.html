@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinhya's Spot — Restaurant</title>
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Remixicon & FontAwesome -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- Header / Navbar -->
+<nav class="navbar">
+  <ul class="nav_items" id="nav_links">
+    <li><a href="home.html#home">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+
+    <div class="section-head" style="display:flex; flex-direction:column; align-items:flex-start;">
+      <h2>About Us</h2>
+      <div class="muted" style="margin-top:6px;">Freshness, flavour, and family.</div>
+    </div>
+
+    <!-- Grid -->
+    <div style="display:grid; gap:15px; grid-template-columns:1.2fr .8fr; align-items:start">
+
+      <!-- Left Side Text -->
+      <div style="background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:18px">
+        <p><strong>Welcome to Sinhya's Spot — Restaurant,</strong></p>
+        <p>Our restaurant serves comforting meals made with care. Whether it's family dinner, a quick lunch, or a celebration, we make food that brings people together.</p>
+        <p>Fresh ingredients, friendly staff, and flavours that feel just like home.</p> 
+        <p>Sinhya's Spot is your happy place. ✨🍽</p>
+      </div>
+
+      <!-- Right Side Video -->
+      <div style="display:flex; justify-content:center; align-items:center;">
+        <video class="menu-video" autoplay muted loop>
+          <source src="Images/food video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="team">
+  <h1>Our <span>Team</span></h1>
+  <div class="team_box">
+    <div class="profile">
+      <img src="Images/raju.jpg" alt="">
+      <div class="info">
+        <h2 class="name">Rajesh Lakhani</h2>
+        <p class="bio">Founder & Leader – He leads with dedication, ensuring every guest enjoys food made with heart, flavor, and excellence.</p>
+        
+    
+      </div>
+    </div>
+
+    <div class="profile">
+      <img src="Images/laksh.jpg" alt="">
+      <div class="info">
+        <h2 class="name">Laksh Lakhani</h2>
+        <p class="bio">Junior Chef – He supports the team with dedication, ensuring every meal is served fresh, flavorful, and made with love.</p>
+        
+      </div>
+    </div>
+
+    <div class="profile">
+      <img src="Images/love.jpg" alt="">
+      <div class="info">
+        <h2 class="name">Love</h2>
+        <p class="bio">Guest Relations – He welcomes every guest with warmth, ensuring their dining experience is delightful and memorable.</p>
+        
+      </div>
+    </div>
+
+  </div>
+</section>
+<script>
+const profiles = document.querySelectorAll('.team .profile');
+
+profiles.forEach(profile => {
+    profile.addEventListener('click', () => {
+        // Remove 'active' from all profiles
+        profiles.forEach(p => p.classList.remove('active'));
+
+        // Add 'active' to clicked profile
+        profile.classList.add('active');
+    });
+});
+</script>
+
+
+</body>
+</html>
+
+    

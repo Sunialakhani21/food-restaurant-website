@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinhya's Spot — Restaurant</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Remixicon & FontAwesome -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  
+    
+  <!-- Header / Navigation -->
+  <div class="logo">
+    <video autoplay muted loop playsinline>
+      <source src="Images/logo.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <ul class="nav_items" id="nav_links">
+    <li><a href="home.html#home">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <!-- Gallery -->
+  <div class="gallery" id="Gallery">
+    <h1>Our <span>Gallery</span></h1>
+    <div class="gallery_box">
+
+      <div class="gallery_card">
+        <img src="Images/Dish 1.jpg" alt="image 1" onclick="openLightbox();currentSlide(1)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/Dish 2.jpg" alt="image 2" onclick="openLightbox();currentSlide(2)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/Dish 3.jpg" alt="image 3" onclick="openLightbox();currentSlide(3)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/Dish 4.jpg" alt="image 4" onclick="openLightbox();currentSlide(4)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/Dish 5.jpg" alt="image 5" onclick="openLightbox();currentSlide(5)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/Dish 6.jpg" alt="image 6" onclick="openLightbox();currentSlide(6)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/Dish 7.jpg" alt="image 7" onclick="openLightbox();currentSlide(7)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/1 degree.jpg" alt="image 8" onclick="openLightbox();currentSlide(8)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/thirsty.jpg" alt="image 9" onclick="openLightbox();currentSlide(9)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/Dish 8.jpg" alt="image 10" onclick="openLightbox();currentSlide(10)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/Dish 9.jpg" alt="image 11" onclick="openLightbox();currentSlide(11)">
+      </div>
+
+      <div class="gallery_card">
+        <img src="Images/Dish 10.jpg" alt="image 12" onclick="openLightbox();currentSlide(12)">
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Popup -->
+  <div id="lightbox" class="lightbox">
+    <div class="lightbox-content">
+      <!-- Slides -->
+      <div class="mySlides"><img src="Images/Dish 1.jpg"></div>
+      <div class="mySlides"><img src="Images/Dish 2.jpg"></div>
+      <div class="mySlides"><img src="Images/Dish 3.jpg"></div>
+      <div class="mySlides"><img src="Images/Dish 4.jpg"></div>
+      <div class="mySlides"><img src="Images/Dish 5.jpg"></div>
+      <div class="mySlides"><img src="Images/Dish 6.jpg"></div>
+      <div class="mySlides"><img src="Images/Dish 7.jpg"></div>
+      <div class="mySlides"><img src="Images/1 degree.jpg"></div>
+      <div class="mySlides"><img src="Images/thirsty.jpg"></div>
+      <div class="mySlides"><img src="Images/Dish 8.jpg"></div>
+      <div class="mySlides"><img src="Images/Dish 9.jpg"></div>
+      <div class="mySlides"><img src="Images/Dish 10.jpg"></div>
+
+      <!-- Controls -->
+      <div class="lightbox-controls">
+        <button onclick="changeSlide(-1)">Previous</button>
+        <button onclick="changeSlide(1)">Next</button>
+        <button onclick="closeLightbox()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  
+<!--Review-->
+
+    <div class="review review-section">  <!-- first section -->
+        <h1>Customer<span>Review</span></h1>
+      
+
+        <div class="review_box">
+            <div class="review_card">
+
+                <div class="review_profile">
+                    <img src="Images/diya .jpg">
+                </div>
+
+                <div class="review_text">
+                  <br>
+                  <h4 class="name" style="color:#ebeae9;">Diya lakhani</h4> 
+
+                    <div class="review_icon">
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star" style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+              
+                  <div class="review_social">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                    <p>
+                        "Loved the cozy vibes and the delicious food!"
+                    </p>
+
+                </div>
+
+            </div>
+
+
+              
+
+                    
+
+            <div class="review_card">
+
+                <div class="review_profile">
+                    <img src="Images/nishu.jpg">
+                </div>
+
+                <div class="review_text">
+                  <br>
+                       <h4 class="name" style="color:#fef6f6;">Nisha parwani</h4>
+
+                    <div class="review_icon">
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                  <div class="review_social">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                    
+                    <p>
+                     "Amazing food, quick service, and friendly staff!"
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="review_card">
+
+                <div class="review_profile">
+                    <img src="Images/sinhya.jpg">
+                </div>
+
+                <div class="review_text">
+                  <br>
+                     <h4 class="name" style="color:#e8e1e1;">Sinhya vankwani</h4>
+
+                    <div class="review_icon">
+                        <i class="fa-solid fa-star" style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star" style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                    </div>
+
+                    <div class="review_social">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+
+                    <p>
+                       
+                         "Perfect spot for delicious food and chill vibes."
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="review_card">
+
+                <div class="review_profile">
+                    <img src="Images/tanisha.jpg">
+                </div>
+
+                <div class="review_text">
+                  <br>
+                       <h4 class="name" style="color:#f3ecec;">Tanisha lohana</h4>
+                    <div class="review_icon">
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star-half-stroke"style="color: #fac031;"></i>
+                    </div>
+
+                    <div class="review_social">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+
+                    <p>
+                           "Fresh flavors, fair deals, and quick response."
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+ 
+<div class="review review-section">  <!-- second section -->
+        <br>
+        <br>
+        <div class="review_box">
+            <div class="review_card">
+
+                <div class="review_profile">
+                    <img src="Images/dishu.jpg">
+                </div>
+
+                <div class="review_text">
+                   <br>
+                    <h4 class="name" style="color:#eae2e2;">Disha</h4>
+
+                    <div class="review_icon">
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star" style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star" style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star" style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star-half-stroke"  style="color: #fac031;"></i>
+                    </div>
+
+                    <div class="review_social">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+
+                    <p>
+                        "Feels just like home every time I visit."
+                    </p>
+
+                </div>
+
+            </div>
+ 
+    
+
+            <div class="review_card">
+
+                <div class="review_profile">
+                    <img src="Images/kiran.jpg">
+                </div>
+
+                <div class="review_text">
+                  <br>
+                   <h4 class="name" style="color:#efeded;">Kiran damani</h4>
+                    <div class="review_icon">
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star-half-stroke"style="color: #fac031;"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="review_social">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+
+                    <p>
+                      "Amazing portions & value. Will come again!"
+                    </p>
+
+                </div>
+
+
+                
+
+           
+           
+  <script>
+    let slideIndex = 1;
+
+    function openLightbox() {
+      document.getElementById("lightbox").style.display = "block";
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").style.display = "none";
+    }
+
+    function currentSlide(n) {
+      slideIndex = n;
+      showSlide(slideIndex);
+    }
+
+    function changeSlide(n) {
+      slideIndex += n;
+      showSlide(slideIndex);
+    }
+
+    function showSlide(n) {
+      let slides = document.getElementsByClassName("mySlides");
+      if (n > slides.length) { slideIndex = 1 }
+      if (n < 1) { slideIndex = slides.length }
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slides[slideIndex - 1].style.display = "block";
+    }
+  </script>
+</body>
+</html>
+
+    
